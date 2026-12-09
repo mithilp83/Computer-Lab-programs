@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1796807094 source:/home/bmscecse/Documents/Mithil/5/main.c
+	<stdio.h>
+	<stdlib.h>
+
